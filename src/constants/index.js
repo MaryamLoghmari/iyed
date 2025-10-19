@@ -65,22 +65,22 @@ export const navItems = [
 const bentoSocialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/share/1CUwfr4btG/",
+    href: "https://www.facebook.com/yosra.zidi.56",
     icon: fb,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/ahmed.cherif_?igsh=MWJ5bHF4YW4waHY0Mg==",
+    href: "https://www.instagram.com/yosra_zidi_?igsh=MWM2aWhrOGRzMnM1Yw==",
     icon: insta,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/ahmed-cherif-a1b9b1324?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    href: "www.linkedin.com/in/yosra-zidi-68227138b",
     icon: Linked,
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/21699620219",
+    href: "https://wa.me/21624030208",
     icon: WhatsApp,
   },
 ];
@@ -221,8 +221,8 @@ export const technologies = [
 ];
 export const myProjects = [
   {
-    title: 'Pedal Position to Requested Torque',
-    desc: 'This project focuses on simulating a simplified Pedal ECU that converts the driver s pedal position into a requested torque for the engine. This torque request is then used by other ECUs (engine, owertrain) to regulate the vehicles performance. By modeling the pedal input signal and translating it into a proportional torque request, students will gain practical experience in representing driver commands, transmitting them over CAN, and visualizing them in CANoe.',
+    title: 'Secuva',
+    desc: 'a luggage security system thats consists of a GPS captor and an alarm ..when your luggages is opened without entering the secret code an alarm goes off and it notifies you with the act of privach violation and provides you with updated  information about its exact location',
     subdesc:
         ' ',
     href: 'https://github.com/medihebtbessi/speedyGoPIDev.git',
@@ -260,8 +260,8 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Hand Gesture Control Robot\n',
-    desc: 'This project focuses on developing an Internet of Things (IoT)–based system designed to enable remote monitoring and control through internet connectivity. Using sensors and microcontrollers, the system collects real-time data and transmits it to an online platform or mobile application for analysis and control. Users can observe system status, receive alerts, and manage connected devices from any location. The project demonstrates the integration of embedded systems with cloud technology, emphasizing automation, data accessibility, and intelligent decision-making in connected environments.',
+    title: 'Smart house',
+    desc: 'This project involves creating a connected smart house that can be controlled and monitored remotely using the Arduino IoT Cloud. Thanks to this online platform, you can visualize sensors in real-time, activate relays, monitor temperature, or even trigger an alarm from your smartphone or PC.',
     subdesc:
         'The project demonstrates the integration of embedded systems with cloud technology, emphasizing automation, data accessibility, and intelligent decision-making in connected environments.',
     href: 'https://etnafes.com/',

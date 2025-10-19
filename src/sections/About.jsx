@@ -18,7 +18,7 @@ const About = () => {
         <TitleHeader
           title="About Me"
           number="01"
-          text="Passionate Automotive Software Engineering student
+          text="passionate applied computer science engineering student 
 "
         />
         <div className="md:mt-20 mt-10">
@@ -37,9 +37,9 @@ const About = () => {
                 {/* Text */}
                 <div className="mt-5 md:mt-0">
                   <h1 className="text-blue-50 md:text-5xl text-3xl">
-CHERIF Ahmed           </h1>
+ZIDI Yosra           </h1>
                   <p className="md:text-xl mt-2">
-I am an Automotive Software Engineering student at ENISO in Tunisia and an active member of JEENISO. I have a strong passion for modern technologies and innovation, and I continuously seek opportunities to expand my skills and knowledge. Outside of academics, I enjoy fishing and playing video games, activities that help me stay balanced and creative.   </p>             </div>
+I am an IT engineering student at ENISO in Tunisia and an active member of JEENISO. I have a strong interest in modern technologies and programming languages, with hands-on experience in Python, HTML, CSS, and JavaScript. I enjoy developing innovative projects that combine technical precision with creative problem-solving. Continuously motivated to learn and improve, I actively seek opportunities to expand my skills and explore emerging tools in software and systems development. winner of the spark competition in 2021  </p>             </div>
               </div>
 
             </div>
