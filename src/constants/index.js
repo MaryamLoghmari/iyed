@@ -65,22 +65,22 @@ export const navItems = [
 const bentoSocialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/yosra.zidi.56",
+    href: "https://www.facebook.com/iyed.belghith.747059",
     icon: fb,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/yosra_zidi_?igsh=MWM2aWhrOGRzMnM1Yw==",
+    href: "https://www.instagram.com/iyed_belghith/",
     icon: insta,
   },
   {
     name: "LinkedIn",
-    href: "www.linkedin.com/in/yosra-zidi-68227138b",
+    href: "https://www.linkedin.com/in/iyed-belghith-040934302?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
     icon: Linked,
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/21624030208",
+    href: "https://wa.me/21699506228",
     icon: WhatsApp,
   },
 ];
@@ -221,8 +221,8 @@ export const technologies = [
 ];
 export const myProjects = [
   {
-    title: 'Secuva',
-    desc: 'a luggage security system thats consists of a GPS captor and an alarm ..when your luggages is opened without entering the secret code an alarm goes off and it notifies you with the act of privach violation and provides you with updated  information about its exact location',
+    title: 'Firefighting Robot',
+    desc: 'The Firefighting Robot is an autonomous system designed to detect and extinguish fires safely and efficiently. Equipped with flame, smoke, and temperature sensors, it identifies fire sources in real time and navigates toward them using obstacle-avoidance technology. Once at the target, it activates a water or CO₂ spray to suppress the flames. Controlled by a microcontroller, the robot can function autonomously or via remote control. This project highlights skills in embedded systems, sensor integration, and robotics, aimed at improving safety and reducing human risk in hazardous environments.',
     subdesc:
         ' ',
     href: 'https://github.com/medihebtbessi/speedyGoPIDev.git',
@@ -241,8 +241,8 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Analysis of Automotive Radar Signals',
-    desc: 'Automotive radars, commonly employed in Advanced Driver Assistance Systems (ADAS) such as obstacle detection and adaptive cruise control, utilize the Doppler effect to accurately determine the distance and relative velocity of surrounding objects.',
+    title: 'Voice Control Robot',
+    desc: 'This project involves the design and development of a voice-controlled robot that operates based on spoken commands. The system uses an Arduino microcontroller as the main control unit to process and execute instructions received through a speech recognition module. A microphone captures the user’s voice, which is converted into digital signals and interpreted by the Arduino to control the robot’s motors and movements. The project demonstrates the integration of voice recognition technology with embedded systems, enabling hands-free robotic control for applications in automation, assistance, and interactive systems.',
     subdesc:
         '',
     href: 'https://github.com/medazizdhaya26/esprit.git',
@@ -260,8 +260,8 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Smart house',
-    desc: 'This project involves creating a connected smart house that can be controlled and monitored remotely using the Arduino IoT Cloud. Thanks to this online platform, you can visualize sensors in real-time, activate relays, monitor temperature, or even trigger an alarm from your smartphone or PC.',
+    title: 'IOT Press',
+    desc: 'This project focuses on developing an Internet of Things (IoT)–based system designed to enable remote monitoring and control through internet connectivity. Using sensors and microcontrollers, the system collects real-time data and transmits it to an online platform or mobile application for analysis and control. Users can observe system status, receive alerts, and manage connected devices from any location. The project demonstrates the integration of embedded systems with cloud technology, emphasizing automation, data accessibility, and intelligent decision-making in connected environments.',
     subdesc:
         'The project demonstrates the integration of embedded systems with cloud technology, emphasizing automation, data accessibility, and intelligent decision-making in connected environments.',
     href: 'https://etnafes.com/',
